@@ -402,6 +402,7 @@
 
   <div class="mq" aria-hidden="true">
     <div class="mq-track" id="mq-track">
+      <span class="mq-item">영마이스터 학술제 IT·SW·로봇 <b>동상</b> · HOS</span>
       <span class="mq-item">충남 PILOT 프로그램 <b>1등 · 충청남도지사상</b></span>
       <span class="mq-item">창업아이디어 경진대회 본선 <b>최우수상 · 교육감상</b></span>
       <span class="mq-item">영마이스터 학술제 <b>전국 3위</b></span>
@@ -419,6 +420,14 @@
       <p class="eyebrow">Featured</p>
       <div class="s-head"><h2>대표 성과</h2><span class="note">눌러서 자세히 보기</span></div>
       <div class="feat">
+        <div class="feat-row" data-slug="hos">
+          <img class="feat-thumb" src="img/hos-logo.svg" alt="HOS 로고" loading="lazy" style="object-fit:contain;background:#fff;padding:6px">
+          <div class="feat-main">
+            <div class="feat-t">영마이스터 학술제 IT·SW·로봇 부문 동상</div>
+            <div class="feat-d">HOS — 온디바이스 AI 홈 에이전트, 먼저 제안하고 스스로 도구를 고르는 집의 운영체제 · 전국마이스터고 교장협의회</div>
+          </div>
+          <span class="feat-meta">2026</span><span class="feat-arrow">→</span>
+        </div>
         <div class="feat-row" data-slug="pilot-camera-mount">
           <img class="feat-thumb" src="img/pilot-model.jpg" alt="카메라 마운트 브라켓 3D 모델" loading="lazy" style="object-fit:contain;background:#fff">
           <div class="feat-main">
@@ -459,7 +468,7 @@
           <span class="feat-meta">2025</span><span class="feat-arrow">→</span>
         </div>
       </div>
-      <p class="numline"><b>8</b> 수상<span>|</span><b>16</b> 프로젝트<span>|</span><b>3</b>회 팀 리딩<span>|</span><b>2</b>종 PyPI 배포</p>
+      <p class="numline"><b>9</b> 수상<span>|</span><b>17</b> 프로젝트<span>|</span><b>3</b>회 팀 리딩<span>|</span><b>2</b>종 PyPI 배포</p>
     </section>
   </main>
 </div>
@@ -529,7 +538,8 @@
   <main class="wrap">
     <section class="blk">
       <p class="eyebrow">Awards</p>
-      <div class="s-head"><h2>수상</h2><span class="note">8 awards · 2025 – 2026</span></div>
+      <div class="s-head"><h2>수상</h2><span class="note">9 awards · 2025 – 2026</span></div>
+      <div class="hrow"><i class="ico ico-award hico"></i><div class="hmain"><div class="ht">영마이스터 학술제 동상 · IT·SW·로봇 부문</div><div class="hs">전국마이스터고등학교 교장협의회</div><div class="hd">HOS — 온디바이스 AI 홈 에이전트</div></div><span class="hdate">2026.11</span></div>
       <div class="hrow"><i class="ico ico-award hico"></i><div class="hmain"><div class="ht">충청남도 친화형 PILOT 프로그램(프로젝트 인턴십) 1등 · 충청남도지사상</div><div class="hs">충남경제진흥원</div><div class="hd">㈜그린에이아이 협업 — 카메라 마운트 브라켓 설계</div></div><span class="hdate">2026.12</span></div>
       <div class="hrow"><i class="ico ico-award hico"></i><div class="hmain"><div class="ht">2026학년도 교내 프로젝트 작품 전시회 1위</div><div class="hs">아산스마트팩토리마이스터고등학교</div><div class="hd">아스마고 세탁실</div></div><span class="hdate">2026.10</span></div>
       <div class="hrow"><i class="ico ico-award hico"></i><div class="hmain"><div class="ht">2026 충남권 고교-대학 창업아이디어 경진대회 본선 최우수상(교육감상)</div><div class="hs">충청남도 교육청</div><div class="hd">AI 완전자동 여행 앱 '따라와유'</div></div><span class="hdate">2026.05</span></div>
@@ -606,6 +616,39 @@
     {key:'infra',n:'04',en:'Infra & Game Server',ko:'인프라 · 게임 서버'}
   ];
   var PROJECTS=[
+    {slug:'hos',cat:'ai',category:'AI · 홈 에이전트',title:'HOS — 집의 운영체제',kind:'built',status:'',
+     kindNote:'<b>구현 프로젝트</b> — Jetson 위에서 실제로 동작하는 온디바이스 AI 홈 에이전트입니다. 소스는 비공개이며 요약만 게시합니다.',
+     badge:{icon:'award',label:'영마이스터 학술제 동상 · 2026',cls:'win'},
+     period:'2026',role:'설계 · 개발',type:'AI 에이전트 · IoT · 임베디드',
+     summary:'리모컨이 아니라 집을 이해하고 먼저 제안하는 온디바이스 AI 홈 에이전트. 로컬 LLM이 음성·자연어 명령을 듣고 스스로 도구를 골라 집 안 기기를 제어하며, 클라우드 없이 집 안에서 모든 추론과 제어가 끝난다.',
+     tags:['Rust · axum','로컬 LLM (LM Studio)','Whisper STT','Piper TTS','MQTT','ESP32 · Pico W','Node-RED','MCP','Jetson'],
+     logo:'img/hos-logo.svg',
+     sections:[
+       {h:'개요',icon:'ai',body:'조명·커튼·TV·에어컨·인덕션·세탁기·건조기를 자연어와 음성으로 제어하는 홈 에이전트 코어. 전시에서 LED가 켜지는 결과만 보이면 "리모컨 아니냐"는 말을 듣게 되므로, 모델이 스스로 도구를 골랐다는 사실 자체를 활동 기록으로 화면에 보여준다.'},
+       {h:'핵심 기능',icon:'check',list:[
+         '<b>LLM 에이전트</b> — 로컬 모델이 명령을 이해해 tool_calls로 도구를 고르고, 모든 호출이 끝날 때까지 루프를 돌린 뒤 자연어로 답변',
+         '<b>음성 호출</b> — 호출어 감지 → 말의 시작·끝 검출 → Whisper STT → 에이전트 → Piper TTS',
+         '<b>능동 제어</b> — 등록된 일정·시각·기기 상태만 근거로 상황을 감지하고 제안을 구성, 사용자가 수락해야만 실행',
+         '<b>자동화 생성</b> — "매일 밤 11시에 안방 불 꺼줘"를 Node-RED 플로우로 만들어 검증 후 배포, 이후엔 HOS가 꺼져도 동작',
+         '<b>집 컴퓨터 제어</b> — 디스크·서비스 상태 조회와 파일 정리까지 다루는 "집의 운영체제"',
+         '<b>연동</b> — 외부 MCP 서버 도구, 구글 캘린더(iCal), 새 메일(IMAP)을 상황 재료로 활용'
+       ]},
+       {h:'설계 원칙',icon:'skills',list:[
+         '<b>몰래 학습하지 않는다</b> — 생활 패턴 추론 대신 사용자가 직접 등록한 명시적 정보만 사용',
+         '<b>먼저 제안하되 스스로 실행하지 않는다</b> — 실행은 항상 사용자 수락 뒤',
+         '<b>규칙은 감지, LLM은 판단·작문</b> — 매 분 LLM을 깨우지 않으면서 에이전트가 판단한다는 전제를 유지',
+         '<b>가짜 숫자를 보여주지 않는다</b> — 읽을 수 없는 센서 값은 카드를 숨김'
+       ]},
+       {h:'LLM 안전장치',icon:'wrench',body:'LLM에게 셸을 주는 기능에는 세 겹의 가드레일을 뒀다. 명령을 sh -c 없이 argv 배열로 직접 실행해 체이닝을 문법적으로 불가능하게 만들고, 읽기 전용 명령만 즉시 실행하며 나머지는 사용자 승인을 받고, 설정·계정·세션·개인키 파일은 읽기 명령이라도 거부해 내용이 LLM 컨텍스트로 새지 않게 했다. 인증은 argon2 해싱과 집 안/외부 구분 권한 모델로 구성.'},
+       {h:'아키텍처',icon:'infra',list:[
+         '<b>코어</b> — Rust · tokio · axum(HTTPS/WebSocket), 약 1.4만 줄, 정적 파일 내장 단일 바이너리',
+         '<b>AI</b> — LM Studio(OpenAI 호환) 로컬 LLM, whisper.cpp(STT), Piper(TTS)',
+         '<b>기기</b> — MQTT로 ESP32·Raspberry Pi Pico W 보드 제어, 발행마다 브로커 PubAck를 확인해 성공·실패를 정확히 안내',
+         '<b>화면</b> — 웹 관제 콘솔(CPU·RAM·온도 실측값), 모바일 PWA, 키오스크, TV 화면'
+       ]}
+     ],
+     award:'영마이스터 학술제 IT·SW·로봇 부문 동상 · 전국마이스터고등학교 교장협의회 (2026.11.11.)'},
+
     {slug:'ttarawayou',cat:'ai',category:'AI · 여행 앱',title:'충청남도 "따라와유"',repo:'https://github.com/SKARCH218/ttarawayou',kind:'idea',status:'',
      kindNote:'<b>아이디어 · 기획 프로젝트</b> — 창업 아이디어 경진대회 출품작. 이 아이디어는 이후 <a href="#p/travit">트레빗(Travit)</a>으로 리브랜딩해 실제 서비스로 구현했습니다.',
      badge:{icon:'award',label:'최우수상 · 2026',cls:'win'},
