@@ -619,9 +619,9 @@
     {slug:'hos',cat:'ai',category:'AI · 홈 에이전트',title:'HOS — 집의 운영체제',kind:'built',status:'',
      kindNote:'<b>구현 프로젝트</b> — Jetson 위에서 실제로 동작하는 온디바이스 AI 홈 에이전트입니다. 소스는 비공개이며 요약만 게시합니다.',
      badge:{icon:'award',label:'영마이스터 학술제 동상 · 2026',cls:'win'},
-     period:'2026',role:'설계 · 개발',type:'AI 에이전트 · IoT · 임베디드',
+     period:'2026',role:'팀 Kims & Lee · 4인',type:'AI 에이전트 · IoT · 임베디드',
      summary:'리모컨이 아니라 집을 이해하고 먼저 제안하는 온디바이스 AI 홈 에이전트. 로컬 LLM이 음성·자연어 명령을 듣고 스스로 도구를 골라 집 안 기기를 제어하며, 클라우드 없이 집 안에서 모든 추론과 제어가 끝난다.',
-     tags:['Rust · axum','로컬 LLM (LM Studio)','Whisper STT','Piper TTS','MQTT','ESP32 · Pico W','Node-RED','MCP','Jetson'],
+     tags:['Rust · axum','로컬 LLM (LM Studio)','Whisper STT','Piper TTS','MQTT','Matter · SmartThings','ESP32 · Pico W','Node-RED','MCP','Jetson Orin Nano'],
      logo:'img/hos-logo.svg',
      sections:[
        {h:'개요',icon:'ai',body:'조명·커튼·TV·에어컨·인덕션·세탁기·건조기를 자연어와 음성으로 제어하는 홈 에이전트 코어. 전시에서 LED가 켜지는 결과만 보이면 "리모컨 아니냐"는 말을 듣게 되므로, 모델이 스스로 도구를 골랐다는 사실 자체를 활동 기록으로 화면에 보여준다.'},
@@ -643,10 +643,16 @@
        {h:'아키텍처',icon:'infra',list:[
          '<b>코어</b> — Rust · tokio · axum(HTTPS/WebSocket), 약 1.4만 줄, 정적 파일 내장 단일 바이너리',
          '<b>AI</b> — LM Studio(OpenAI 호환) 로컬 LLM, whisper.cpp(STT), Piper(TTS)',
-         '<b>기기</b> — MQTT로 ESP32·Raspberry Pi Pico W 보드 제어, 발행마다 브로커 PubAck를 확인해 성공·실패를 정확히 안내',
-         '<b>화면</b> — 웹 관제 콘솔(CPU·RAM·온도 실측값), 모바일 PWA, 키오스크, TV 화면'
-       ]}
+         '<b>기기</b> — MQTT로 ESP32·Raspberry Pi Pico W 자작 보드 제어, Matter·SmartThings 개방형 커넥터로 제조사가 달라도 같은 목록으로 연동, 발행마다 브로커 PubAck를 확인해 성공·실패를 정확히 안내',
+         '<b>화면</b> — 웹 관제 콘솔(CPU·RAM·온도 실측값), 모바일 PWA, 키오스크, TV 화면',
+         '<b>구동</b> — Jetson Orin Nano 한 대에서 음성 인식부터 판단·제어까지 처리, systemd 서비스로 상주'
+       ]},
+       {h:'시연 모형',icon:'hw',body:'발표와 시연을 위해 직접 그린 도면 그대로 1000 × 800mm 크기의 집 모형을 제작했다. 프레임 조립, 패널 배선, 기기 배치까지 직접 하고, "거실 불 켜줘"라고 말하면 모형 속 기기들이 응답하며 거실 불이 실제로 켜지도록 구성했다.'}
      ],
+     resources:[
+       {icon:'external',label:'발표 자료 보기',sub:'2026 교내 프로젝트 발표 대회 · 13장 · ← → 키로 넘기기',url:'presentation/hos.html'}
+     ],
+     team:['팀 Kims & Lee (아산스마트팩토리마이스터고) — 김태훈 · 김준서 · 김재원 · 이윤호'],
      award:'영마이스터 학술제 IT·SW·로봇 부문 동상 · 전국마이스터고등학교 교장협의회 (2026.11.11.)'},
 
     {slug:'ttarawayou',cat:'ai',category:'AI · 여행 앱',title:'충청남도 "따라와유"',repo:'https://github.com/SKARCH218/ttarawayou',kind:'idea',status:'',
