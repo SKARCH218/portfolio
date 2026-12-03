@@ -237,6 +237,12 @@
   @media (max-width:640px){.skills{grid-template-columns:1fr;}}
   .mj{display:grid;grid-template-columns:1fr 1fr;gap:26px 40px;}
   @media (max-width:640px){.mj{grid-template-columns:1fr;}}
+  .mj-note{margin-top:34px;padding:22px 24px;border-radius:12px;border:1px solid var(--line);border-left:3px solid var(--accent);background:var(--surface);}
+  .mj-note .lead{font-size:var(--t17);font-weight:750;line-height:1.55;color:var(--ink);}
+  .mj-note p{font-size:var(--t15);line-height:1.75;color:var(--ink2);margin-top:12px;}
+  .mj-flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px;}
+  .mj-flow span{font-size:var(--t13);font-weight:700;color:var(--accent);background:var(--accent-soft);border-radius:7px;padding:5px 12px;user-select:none;}
+  .mj-flow i{font-style:normal;color:var(--faint);font-size:var(--t13);user-select:none;}
   .mj h3{font-size:var(--t15);font-weight:750;margin-bottom:5px;}
   .mj .mj-d{font-size:var(--t13);color:var(--faint);margin-bottom:10px;}
   .mj .mj-c{display:flex;flex-wrap:wrap;gap:7px;}
@@ -519,6 +525,11 @@
         <div><h3>설계 · 3D · PCB</h3><p class="mj-d">기구 설계, 3D 모델링, 회로(PCB) 설계까지</p><div class="mj-c"><span>Autodesk Fusion</span><span>Autodesk Inventor</span><span>KiCad</span><span>Blender</span><span>Blockbench</span></div></div>
         <div><h3>산업 자동화</h3><p class="mj-d">스마트팩토리 전공 기반 제어</p><div class="mj-c"><span>Siemens PLC</span><span>TIA Portal</span><span>LAD</span><span>SCL</span><span>HMI</span></div></div>
         <div><h3>시스템 · 네트워크</h3><p class="mj-d">서버·네트워크 구성과 운영</p><div class="mj-c"><span>Linux (Ubuntu)</span><span>Network</span></div></div>
+      </div>
+      <div class="mj-note">
+        <p class="lead">IT 개발 역량뿐만 아니라 전기·전자, 그리고 스마트팩토리 역량까지 갖추었습니다.<br>제가 생각한 아이디어를 현실로 만들 수 있는 능력을 갖추었습니다.</p>
+        <p>IoT 기기로 현장의 정보를 수집하고, 통신 기술로 PLC를 제어해 설비를 자동화하며, 여기에 AI를 더해 설비가 스스로 상태를 읽고 판단하는 스마트팩토리를 구현할 수 있습니다. 센서 데이터를 AI로 분석해 고장을 미리 예측한 태양광 예지보전 시스템이 그 출발점이었습니다.</p>
+        <div class="mj-flow"><span>IoT 정보 수집</span><i>→</i><span>통신</span><i>→</i><span>PLC 제어</span><i>→</i><span>설비 자동화</span><i>→</i><span>AI 분석 · 예측</span></div>
       </div>
     </section>
 
