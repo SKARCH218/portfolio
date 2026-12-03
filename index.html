@@ -235,6 +235,12 @@
   /* ===== skills ===== */
   .skills{display:grid;grid-template-columns:1fr 1fr;gap:4px 40px;}
   @media (max-width:640px){.skills{grid-template-columns:1fr;}}
+  .mj{display:grid;grid-template-columns:1fr 1fr;gap:26px 40px;}
+  @media (max-width:640px){.mj{grid-template-columns:1fr;}}
+  .mj h3{font-size:var(--t15);font-weight:750;margin-bottom:5px;}
+  .mj .mj-d{font-size:var(--t13);color:var(--faint);margin-bottom:10px;}
+  .mj .mj-c{display:flex;flex-wrap:wrap;gap:7px;}
+  .mj .mj-c span{font-size:var(--t13);font-weight:600;color:var(--ink2);background:var(--soft);border:1px solid var(--line);border-radius:7px;padding:4px 11px;user-select:none;}
   .sk{display:grid;grid-template-columns:22px 112px 1fr 44px;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);}
   .sk .skico{font-size:var(--t20);}
   .sk-nm b{font-size:var(--t15);font-weight:700;display:block;line-height:1.2;}
@@ -502,6 +508,17 @@
         <div class="sk"><span class="li li-c skico"></span><div class="sk-nm"><b>C</b><small>freeRTOS</small></div><div class="bar" data-lvl="4"><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i></div><span class="lvl" tabindex="0" data-tip="능숙 — 실무 프로젝트를 독립적으로 수행하는 수준">능숙</span></div>
         <div class="sk"><span class="li li-mysql skico"></span><div class="sk-nm"><b>SQL</b><small>MySQL · PG</small></div><div class="bar" data-lvl="3"><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i></div><span class="lvl" tabindex="0" data-tip="활용 — 공식 문서를 참고해 기능을 구현하는 수준">활용</span></div>
         <div class="sk"><span class="li li-arduino skico"></span><div class="sk-nm"><b>HW/IoT</b><small>ESP32 · Jetson</small></div><div class="bar" data-lvl="4"><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i></div><span class="lvl" tabindex="0" data-tip="능숙 — 실무 프로젝트를 독립적으로 수행하는 수준">능숙</span></div>
+      </div>
+    </section>
+
+    <section class="blk">
+      <p class="eyebrow">Hardware &amp; Maker</p>
+      <div class="s-head"><h2>전공 · 제작 기술</h2><span class="note">소프트웨어뿐 아니라 설계·자동화·시스템까지</span></div>
+      <div class="mj">
+        <div><h3>임베디드 · 컴퓨팅</h3><p class="mj-d">보드를 직접 구성하고 제어</p><div class="mj-c"><span>Raspberry Pi 4</span><span>Raspberry Pi 5</span><span>Jetson</span></div></div>
+        <div><h3>설계 · 3D</h3><p class="mj-d">기구 설계부터 3D 모델링까지</p><div class="mj-c"><span>Autodesk Fusion</span><span>Autodesk Inventor</span><span>Blender</span><span>Blockbench</span></div></div>
+        <div><h3>산업 자동화</h3><p class="mj-d">스마트팩토리 전공 기반 제어</p><div class="mj-c"><span>Siemens PLC</span></div></div>
+        <div><h3>시스템 · 네트워크</h3><p class="mj-d">서버·네트워크 구성과 운영</p><div class="mj-c"><span>Linux (Ubuntu)</span><span>Network</span></div></div>
       </div>
     </section>
 
